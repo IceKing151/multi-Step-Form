@@ -1,0 +1,303 @@
+body{
+    background-color: #eef5ff;
+}
+.white-card {
+    background-color: #fff;
+    width: 750px;
+    min-height: 450px;
+    margin-inline: auto;
+    margin-top: 70px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    gap: 80px;
+}
+.sidebar {
+    background-image: url(../assets/images/bg-sidebar-desktop.svg);
+    width: 200px;
+    height: 450px;
+    background-size: cover;
+    border-radius: 8px;
+}
+.d-flex-s {
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+}
+.sidebar span {
+    border: 1px solid white;
+    border-radius: 50%;
+    padding: 5px 10px;
+    margin-left: 20px;
+    color: #fff;
+    margin-right: 20px;
+}
+.step-no{
+    margin: 2px;
+    color: #fff;
+}
+.step-text{
+    margin: 2px;
+    color: #fff;
+}
+.inputOne {
+    width: 370px;
+    height: 30px;
+    margin-bottom: 23px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    outline: none;
+}
+#ns-Btn {
+    width: 100px;
+    height: 36px;
+    background-color: #052d5c;
+    border-radius: 7px;
+    border: none;
+    color: #fff;
+    margin-left: 275px;
+    margin-top: 40px;
+}
+.so-text {
+    margin-bottom: 40px;
+}
+.error-msg-so {
+    color: red;
+    margin-left: 140px;
+}
+.bouquet-card {
+    width: 130px;
+    min-height: 60px;
+    border: 1px solid #ecebee;
+    background-color: #fff;
+    border-radius: 8px;
+}
+.bouquet-card:hover {
+    border: 1.5px solid #7f7bc6;
+}
+.bouquet-card.selected {
+    border: 1.5px solid #7f7bc6;
+}
+.bc-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+.image-stwo {
+    margin: 15px 0 0 15px;
+    width: 35px;
+}
+.stwo-h6 {
+    margin: 45px 0 2px 15px;
+}
+.stwo-p {
+    margin: 6px 0 0 15px;
+}
+.my-container {
+    background-color: #f8f9fe;
+    width: 430px;
+    height: 40px;
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.white-btn-container {
+    background-color: #042858;
+    width: 33px;
+    height: 18px;
+    border-radius: 10px;
+    display: inline-block;
+    position: relative;
+    margin: 0 15px;
+}
+.white-btn {
+    border-radius: 50%;
+    width: 11px;
+    height: 11px;
+    border: none;
+    position: absolute;
+    top: 17%;
+    left: 9%;
+    transition: ease-in 0.2s;
+}
+.white-btn.toggled {
+    left: 50%;
+}
+.gb-btn {
+    background-color: #fff;
+    color: grey;
+    border: none;
+    margin-top: 45px;
+}
+.gb-btn:hover {
+    color: #12233a;
+}
+.st-btn-flex {
+    display: flex;
+}
+.containersth-Irving {
+    width: 350px;
+    height: 60px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    border: 1px solid grey;
+    border-radius: 8px;
+}
+.containersth-Irving:hover {
+    border: 1.5px solid #a4a2cb;
+}
+.containersth-Irving:has(input[type="checkbox"]:checked) {
+    border: 1.5px solid #a4a2cb;
+}
+.containersth-Irving h6 {
+    margin: 2px;
+}
+.containersth-Irving p {
+    margin: 2px;
+}
+/* #ns-btn + #ns-btn-sth {
+    margin-left: 100px;
+} */
+.blue-bg {
+    background-color: #f8f9fe;
+    width: 350px;
+    min-height: 100px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 35px;
+}
+#confirm-btn {
+    background-color: #473ffe;
+    width: 85px;
+    height: 35px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 35px;
+}
+.price-margin-sth {
+    padding-left: 36px;
+}
+.price-margin2-sth {
+    padding-left: 60px;
+}
+.price-margin3-sth {
+    padding-left: 25px;
+}
+.sf-btn-flex {
+    display: flex;
+    gap: 230px;
+    /* margin-top: 100px; */
+}
+.sfi-container {
+    text-align: center;
+    margin-top: 100px;
+}
+.tick-img{
+    width: 60px;
+}
+.sth-btn-flex {
+    display: flex;
+}
+.selected-filter {
+    background-color: #c0e5f7;
+    color: black;
+}
+.icon {
+   color: #fff;
+}
+
+@media all and (max-width: 850px) {
+.white-card {
+   flex-direction: column;
+   width: 350px; 
+   min-height: 600px;
+   padding: 0; 
+   background-color: #eef5ff;
+   margin-top: 0;
+}
+.sidebar {
+   background-image: url(../assets/images/bg-sidebar-mobile.svg); 
+   width: 350px;
+   height: 150px;
+   border-radius: 0;
+   display: flex;
+   gap: 0;
+}
+body {
+    background-color: #fff;
+}
+.inputOne {
+    width: 250px;
+}
+form {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 310px;
+    height: 360px;
+    margin-inline: auto;
+    padding: 0 0 0 15px;
+    margin-top: -130px;
+}
+.d-flex-s div {
+    display: none;
+}
+.d-flex-s {
+    align-items: start;
+}
+.sidebar span {
+    text-align: center;
+}
+#ns-Btn {
+    margin-left: 100px;
+}
+.error-msg-so {
+    margin-left: 0;
+}
+.containersth-Irving {
+    width: 290px;
+}
+.containersth-Irving h6 {
+    margin: 2px 0 2px -10px;
+}
+.containersth-Irving p {
+   margin: 2px 0 2px -10px;
+}
+.blue-bg {
+    width: 250px;
+}
+.sf-btn-flex {
+    gap: 120px;
+    margin-top: 80px;
+}
+.sth-btn-flex {
+    display: flex;
+    margin-top: 80px;
+}
+.st-btn-flex {
+    margin-top: 0px;
+}
+.bc-container {
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 10px;
+}
+.bouquet-card {
+    width: 200px;
+    /* height: 60px; */
+    display: flex;
+}
+.stwo-h6 {
+    margin: 15px 0 0px 15px;
+}
+.image-stwo {
+    margin: 0 0 0 15px;
+}
+.my-container {
+    width: 300px;
+}
+}
