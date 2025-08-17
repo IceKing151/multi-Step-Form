@@ -2,7 +2,7 @@ import "./App.css";
 import Sidebar from "./Sidebar";
 import StepOne from "./Steps/StepOne";
 import { StepTwo } from "./Steps/StepTwo";
-import StepThree from './Steps/StepThree';
+import StepThree from "./Steps/StepThree";
 import StepFour from "./Steps/StepFour";
 import StepFive from "./Steps/StepFive";
 import { useState, createContext } from "react";
@@ -12,14 +12,12 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 export const BouquetContext = createContext(null);
 
 export let ServiceContext = createContext(null);
-
+export const PriceContext = createContext(null);
 
 function App() {
-
   let [chosenBouquet, setChosenBouquet] = useState(null);
 
   var [extra, setExtra] = useState([]);
-
 
   // function Bouquet () {
   //    Arcade && setChosenBouquet('arcade')
@@ -33,22 +31,30 @@ function App() {
   //   Pro && setChosenBouquet('pro')
   // }
 
-
   return (
     <>
       <div className="white-card">
-
-
         <Router>
-        <Sidebar />
+          <Sidebar />
           <BouquetContext.Provider value={chosenBouquet}>
             <ServiceContext.Provider value={extra}>
               <Routes>
                 <Route path="/" element={<StepOne />}></Route>
 
-                <Route path="/StepTwo" element={<StepTwo chosenBouquet={chosenBouquet} setChosenBouquet={setChosenBouquet} />}></Route>
+                <Route
+                  path="/StepTwo"
+                  element={
+                    <StepTwo
+                      chosenBouquet={chosenBouquet}
+                      setChosenBouquet={setChosenBouquet}
+                    />
+                  }
+                ></Route>
 
-                <Route path="/StepThree" element={<StepThree extra={extra} setExtra={setExtra} />}></Route>
+                <Route
+                  path="/StepThree"
+                  element={<StepThree extra={extra} setExtra={setExtra} />}
+                ></Route>
 
                 <Route path="/StepFour" element={<StepFour />}></Route>
                 <Route path="/StepFive" element={<StepFive />}></Route>
@@ -57,7 +63,6 @@ function App() {
           </BouquetContext.Provider>
         </Router>
 
-
         {/* <StepOne></StepOne> */}
         {/* <StepTwo/>
           <StepThree/>
@@ -65,7 +70,7 @@ function App() {
           <StepFive/> */}
       </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
